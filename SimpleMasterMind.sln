@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMasterMind.Game", "src\SimpleMasterMind.Game\SimpleMasterMind.Game.csproj", "{0880314B-76D4-4461-9F0F-6B7F2F7038D9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8D280A54-A9CB-423C-896E-E5A4AF0548D9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6D837FD4-C2E6-4115-8568-75A58374C567}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMasterMind.Game.Tests", "tests\SimpleMasterMind.Game.Tests\SimpleMasterMind.Game.Tests.csproj", "{D39461C1-9B63-4BB5-B15F-F50E51BC7560}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMasterMind.Console", "src\SimpleMasterMind.Console\SimpleMasterMind.Console.csproj", "{DEABFE63-3F82-4038-916B-63DF44E89C98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0880314B-76D4-4461-9F0F-6B7F2F7038D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0880314B-76D4-4461-9F0F-6B7F2F7038D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0880314B-76D4-4461-9F0F-6B7F2F7038D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0880314B-76D4-4461-9F0F-6B7F2F7038D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D39461C1-9B63-4BB5-B15F-F50E51BC7560}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D39461C1-9B63-4BB5-B15F-F50E51BC7560}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D39461C1-9B63-4BB5-B15F-F50E51BC7560}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D39461C1-9B63-4BB5-B15F-F50E51BC7560}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEABFE63-3F82-4038-916B-63DF44E89C98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEABFE63-3F82-4038-916B-63DF44E89C98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEABFE63-3F82-4038-916B-63DF44E89C98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEABFE63-3F82-4038-916B-63DF44E89C98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0880314B-76D4-4461-9F0F-6B7F2F7038D9} = {6D837FD4-C2E6-4115-8568-75A58374C567}
+		{D39461C1-9B63-4BB5-B15F-F50E51BC7560} = {8D280A54-A9CB-423C-896E-E5A4AF0548D9}
+		{DEABFE63-3F82-4038-916B-63DF44E89C98} = {6D837FD4-C2E6-4115-8568-75A58374C567}
+	EndGlobalSection
+EndGlobal
