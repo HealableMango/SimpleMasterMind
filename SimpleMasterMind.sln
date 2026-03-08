@@ -8,7 +8,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6D837FD4-C2E
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMasterMind.Game.Tests", "tests\SimpleMasterMind.Game.Tests\SimpleMasterMind.Game.Tests.csproj", "{D39461C1-9B63-4BB5-B15F-F50E51BC7560}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMasterMind.Console", "src\SimpleMasterMind.Console\SimpleMasterMind.Console.csproj", "{DEABFE63-3F82-4038-916B-63DF44E89C98}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMasterMind.ConsoleApp", "src\SimpleMasterMind.ConsoleApp\SimpleMasterMind.ConsoleApp.csproj", "{DEABFE63-3F82-4038-916B-63DF44E89C98}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
